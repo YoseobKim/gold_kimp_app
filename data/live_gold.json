@@ -1,18 +1,18 @@
 {
-  "ts": 1798069201517,
-  "tsj": 1798069195067,
-  "date": "Dec 23rd 2026, 06:39:55 pm NY",
+  "ts": 1798154513031,
+  "tsj": 1798154505078,
+  "date": "Dec 24th 2026, 06:21:45 pm NY",
   "items": [
     {
       "curr": "USD",
-      "xauPrice": 3624.455,
-      "xagPrice": 42.0445,
-      "chgXau": 34.0801,
-      "chgXag": 0.8835,
-      "pcXau": 0.9492,
-      "pcXag": 2.1464,
-      "xauClose": 3590.37495,
-      "xagClose": 41.161
+      "xauPrice": 3636.795,
+      "xagPrice": 42.6218,
+      "chgXau": 33.325,
+      "chgXag": 0.9976,
+      "pcXau": 0.9248,
+      "pcXag": 2.3967,
+      "xauClose": 3603.47,
+      "xagClose": 41.6242
     }
   ]
 }
